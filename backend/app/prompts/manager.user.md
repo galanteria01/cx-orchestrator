@@ -1,0 +1,3 @@
+Customer query:
+{input}
+
